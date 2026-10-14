@@ -54,6 +54,7 @@ export function middleware(request: NextRequest) {
       https://res.cloudinary.com;
 
     frame-src
+      'self'
       https://www.youtube.com
       https://www.youtube-nocookie.com;
 

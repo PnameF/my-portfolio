@@ -179,7 +179,7 @@ export default function ProjectsClient() {
   const displayedProducts = showAll ? sortedDatas : sortedDatas.slice(0, 12);
 
   const tagBtnBase =
-    "text-xs lg:text-sm px-6 py-1.5 rounded-full border border-1 lg:border-2 transition-all duration-200 ease-out transform will-change-[transform,opacity]";
+    "text-xs lg:text-sm px-6 py-1.5 rounded-full border lg:border-2 transition-all duration-200 ease-out transform will-change-[transform,opacity]";
 
   const updateFilters = (updates) => {
     const params = new URLSearchParams(searchParams.toString());

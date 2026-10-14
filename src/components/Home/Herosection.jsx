@@ -9,7 +9,7 @@ import Image from 'next/image'
 
 export default function HeroSection() {
     return (
-        <section className="relative min-h-screen xl:max-h-[850px] min-lg:px-10 2xl:max-h-[800px] 3xl:max-h-[750px] flex justify-center overflow-hidden bg-[#EEEDEF]">
+        <section className="relative min-h-screen xl:max-h-212.5 lg:px-10 2xl:max-h-200 3xl:max-h-187.5 flex justify-center overflow-hidden bg-surface-container">
 
             <div className="max-w-container-max 3xl:max-w-[1900px] mx-auto px-margin-mobile md:px-gutter pt-23 xl:pt-5 2xl:pt-20 w-full grid grid-cols-1 lg:grid-cols-12 items-end max-md:justify-items-center gap-8 transition-all duration-1000 opacity-100 translate-y-0">
                 <div className="relative z-30 lg:col-span-5 flex flex-col gap-2 md:self-center 3xl:self-end ">
@@ -24,13 +24,13 @@ export default function HeroSection() {
                         </Link>
                     </div>
                 </div>
-                <div className="relative  lg:col-span-7  w-full  min-h-[500px]  lg:min-h-[850px] flex items-end justify-center ">
+                <div className="relative  lg:col-span-7  w-full  min-h-125  lg:min-h-212.5 flex items-end justify-center ">
                     <div className="absolute max-sm:scale-55 max-lg:scale-65 max-xl:scale-75 xl:scale-100 2xl:scale-130 -left-2 sm:-left-8 max-sm:-left-10 max-lg:-left-20  max-sm:bottom-[35%] max-lg:bottom-[45%] lg:bottom-[30%] 2xl:bottom-[45%] 
                     floating-element
                     z-30 scale-75">
                         <div className='grid grid-cols-1 justify-items-end' >
                             <FaLocationArrow className='text-blue-700 text-2xl' />
-                            <div className='bg-blue-700/90 backdrop-blur mx-3 px-6 py-3 rounded-full text-white font-bold max-2xl:text-base 2xl:text-lg flex items-center gap-2 shadow-xl border-7 border-[#ebebeb]'>
+                            <div className='bg-blue-700/90 backdrop-blur mx-3 px-6 py-3 rounded-full text-white font-bold max-2xl:text-base 2xl:text-lg flex items-center gap-2 shadow-xl border-7 border-soft-gray'>
                                 <FaPaintBrush className='material-symbols-outlined text-[18px]' />
                                 Graphic Designer
                             </div>
@@ -39,7 +39,7 @@ export default function HeroSection() {
                     <div className="absolute max-sm:scale-55 max-lg:scale-60 max-xl:scale-75 xl:scale-100 2xl:scale-130 -right-15 sm:-right-8 max-sm:-right-20 max-sm:top-4/7 max-lg:top-1/2 lg:bottom-[15%]  z-30  floating-element delay-1s">
                         <div className='grid grid-cols-1 justify-items-start'>
                             <FaLocationArrow className='text-blue-700 text-2xl -scale-100 rotate-90' />
-                            <div className="bg-blue-700/90 backdrop-blur mx-3 px-6 py-3 rounded-full text-white font-bold max-2xl:text-base 2xl:text-lg flex items-center gap-2 shadow-xl border-7 border-[#ebebeb]">
+                            <div className="bg-blue-700/90 backdrop-blur mx-3 px-6 py-3 rounded-full text-white font-bold max-2xl:text-base 2xl:text-lg flex items-center gap-2 shadow-xl border-7 border-soft-gray">
                                 <MdAnimation className="material-symbols-outlined text-[18px]" />
                                 Motion Graphic
                             </div>
@@ -49,14 +49,14 @@ export default function HeroSection() {
                     <div className="absolute max-sm:scale-55 max-lg:scale-60 max-xl:scale-75 xl:scale-100 2xl:scale-130 max-sm:-left-10 sm:left-0 max-sm:top-5/7 sm:bottom-1/12 z-30 floating-element delay-2s">
                         <div className='grid grid-cols-1 justify-items-end'>
                             <FaLocationArrow className='text-blue-700 text-2xl' />
-                            <div className=" bg-blue-700/90 backdrop-blur mx-3 px-6 py-3 rounded-full text-white font-bold max-2xl:text-base 2xl:text-lg flex items-center gap-2 shadow-xl border-7 border-[#ebebeb]">
+                            <div className=" bg-blue-700/90 backdrop-blur mx-3 px-6 py-3 rounded-full text-white font-bold max-2xl:text-base 2xl:text-lg flex items-center gap-2 shadow-xl border-7 border-soft-gray">
                                 <IoIosVideocam className="material-symbols-outlined text-[18px]" />
                                 Video Editor
                             </div>
                         </div>
                     </div>
 
-                    <div className="relative lg:col-span-7 w-full  h-[430px]  sm:h-[500px] lg:h-[650px] xl:h-[1000px]  flex  items-end justify-center">
+                    <div className="relative lg:col-span-7 w-full  h-107.5  sm:h-125 lg:h-162.5 xl:h-250  flex  items-end justify-center">
                         <Image alt="Patcharadol Soimanee Portfolio"
                             className="aspect-square rounded-2xl relative z-20 object-contain object-bottom"
                             src="https://res.cloudinary.com/donnu2idb/image/upload/v1785071926/%E0%B8%9B%E0%B8%81cover_2x_zivdnx.png"

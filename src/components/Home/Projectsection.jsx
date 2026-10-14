@@ -36,7 +36,7 @@ export default function Projectsection({data}) {
 
     return (
         <section className="py-section-gap-mobile md:py-section-gap-desktop relative overflow-hidden" id="work">
-            <div className="absolute inset-y-0 right-[-85%] w-[100%] bg-black/5 -skew-x-[10deg] -z-10">
+            <div className="absolute inset-y-0 right-[-85%] w-full bg-black/5 skew-x-[-10deg] -z-10">
             </div>
             <div
                 className="max-w-container-max mx-auto px-margin-mobile md:px-gutter transition-all duration-1000 opacity-100 translate-y-0">
@@ -70,7 +70,7 @@ export default function Projectsection({data}) {
 
                         >
                             <div
-                                className="project-img-container relative overflow-hidden rounded-2xl aspect-[16/10] bg-surface-container shadow-xl">
+                                className="project-img-container relative overflow-hidden rounded-2xl aspect-16/10 bg-surface-container shadow-xl">
                                 <Link href={`/projects/${project26.slug}`} target="_parent" className="relative block w-full h-full">
                                     <Image fill sizes="(max-width: 768px) 100vw, 60vw" className="object-cover" alt="Futuristic motion graphic preview"
                                         src={project26.thumbnail} unoptimized={project26.thumbnail?.endsWith(".gif")} loading="lazy"/>
@@ -107,7 +107,7 @@ export default function Projectsection({data}) {
 
                         >
                             <div
-                                className="project-img-container relative overflow-hidden rounded-2xl h-[400px] md:h-[600px] bg-surface-container shadow-lg">
+                                className="project-img-container relative overflow-hidden rounded-2xl h-100 md:h-150 bg-surface-container shadow-lg">
                                 <Link href={`/projects/${project15.slug}`} target="_parent" className="relative block w-full h-full">
                                     <Image fill sizes="(max-width: 768px) 100vw, 40vw" className="object-cover" alt="Elegant minimalist posters"
                                         src={project15.thumbnail} unoptimized={project15.thumbnail?.endsWith(".gif")} loading="lazy"/>

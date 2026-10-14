@@ -35,7 +35,7 @@ export default function ExpTimeline({data}) {
                     left-8
                     md:left-1/2
                     md:-translate-x-1/2
-                    w-[2px]
+                    w-0.5
                     overflow-hidden">
                     {/* เส้นพื้นหลัง */}
                     <div className="absolute inset-0 bg-neutral-200" />
@@ -52,7 +52,7 @@ export default function ExpTimeline({data}) {
                         inset-0
                         origin-top
                         rounded-full
-                        bg-gradient-to-b
+                        bg-linear-to-b
                         from-cyan-400
                         via-blue-500
                         to-purple-500

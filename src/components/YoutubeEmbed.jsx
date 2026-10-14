@@ -74,7 +74,7 @@ export default function YouTubeEmbed({ video, title = "Portfolio project video" 
         title={title}
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         allowFullScreen
-        loading="lazy"
+        loading="eager"
         referrerPolicy="strict-origin-when-cross-origin"
       />
     </div>

@@ -28,7 +28,7 @@ export default function Certificatescontent({data}) {
                     >
                         <div
                             className="p-6 h-full bg-white rounded-xl outline-2 outline-variant/30 hover:outline-electric-blue/30 transition-all shadow-sm ease-in-out duration-700">
-                            <div className="max-w-[500px] w-full h-auto mb-4 mx-auto md:mx-0">
+                            <div className="max-w-125 w-full h-auto mb-4 mx-auto md:mx-0">
                                 <Image alt={item.alt} width={500} height={350}
                                     sizes="(max-width: 768px) 100vw, 500px"
                                     className="w-full h-auto object-contain"

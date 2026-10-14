@@ -97,9 +97,9 @@ const NavBar = () => {
         ${showNav ? "translate-y-0" : "-translate-y-full opacity-0"}
       `}
             >
-                <nav className="content-center 2xl:text-2xl relative bg-[#ebebeb] rounded-xl  md:px-0 max-lg:px-[50px] lg:px-[100px]  xl:px-[140px] w-screen h-[56px] 2xl:h-[80px] 2xl:mx-[240px] max-2xl:mx-[50px] mt-[10px]">
+                <nav className="content-center 2xl:text-2xl relative bg-soft-gray rounded-xl  md:px-0 max-lg:px-12.5 lg:px-25  xl:px-35 w-screen h-14 2xl:h-[80px] 2xl:mx-60 max-2xl:mx-12.5 mt-2.5">
 
-                    <div className="container grid grid-cols-2 justify-self-center items-center w-full mx-[50px] ">
+                    <div className="container grid grid-cols-2 justify-self-center items-center w-full mx-12.5 ">
                         <div className="flex">
                             <Link href="/home" target='_parent' className='flex flex-row gap-1 font-black text-2xl items-center'>
                                 <Image src="/FriendalyLogo.png" alt="Logo" width={60} height={60} loading="eager" className='brightness-0 h-12 w-12 2xl:h-15 2xl:w-15 ' /> Freindaly
@@ -158,7 +158,7 @@ const NavBar = () => {
 
             {/* Navbar สำหรับมือถือ (แสดงเฉพาะเมื่อ toggle เปิด) */}
             <div className="fixed top-0 left-0 w-full z-50 md:hidden">
-                <div className='grid grid-cols-2 w-screen bg-[#ebebeb] h-[60px] bg-opacity-90 items-center mx-auto px-[50px] pt-2'>
+                <div className='grid grid-cols-2 w-screen bg-soft-gray h-15 bg-opacity-90 items-center mx-auto px-12.5 pt-2'>
                     <Image src="/FriendalyLogo.png" alt="Logo" className=' brightness-0 justify-items-start  h-12 w-12 ' height={48} width={48} />
                     <HiOutlineBars3
                         onClick={updateToggle}
@@ -171,7 +171,7 @@ const NavBar = () => {
 
             {
                 toggle && (
-                    <div className="md:hidden fixed inset-x-0 top-0 z-100 transition-transform duration-300 ease-in-out bg-[#ebebeb] p-2 bg-opacity-90 flex flex-col justify-center items-center">
+                    <div className="md:hidden fixed inset-x-0 top-0 z-100 transition-transform duration-300 ease-in-out bg-soft-gray p-2 bg-opacity-90 flex flex-col justify-center items-center">
                         <ul className="m-5 mb-4 gap-x-5 gap-y-2 text-center flex flex-col space-y-6 items-center justify-center flex-wrap md:text-sm">
                             <li>
                                 <Link href="/home" className="  text-base hover:text-blue-500" target='_parent' onClick={() => setToggle(false)}>

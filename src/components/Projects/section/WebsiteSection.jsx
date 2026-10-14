@@ -10,7 +10,7 @@ export default function WebsiteSection({ section }) {
         <iframe
           src={section.url}
           title={section.title || "Website preview"}
-          className="w-full h-[600px]"
+          className="w-full h-150"
         />
       </div> */}
 

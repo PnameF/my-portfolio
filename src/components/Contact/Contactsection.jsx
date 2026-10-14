@@ -79,7 +79,7 @@ export default function Contactsection() {
 
     const Allstype = "px-4 py-2 border-2 border-white rounded-xl"
     return (
-        <section className="py-section-gap-mobile md:py-section-gap-desktop md:px-[25px] bg-deep-navy text-white relative overflow-hidden">
+        <section className="py-section-gap-mobile md:py-section-gap-desktop md:px-6.25 bg-deep-navy text-white relative overflow-hidden">
             <div className="max-w-container-max mx-auto px-margin-mobile md:px-gutter relative z-10 transition-all duration-1000 opacity-100 translate-y-0">
                 <div className='grid grid-cols-1 md:grid-cols-2 gap-16'>
                     <div>

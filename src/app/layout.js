@@ -1,13 +1,14 @@
 import { IBM_Plex_Sans_Thai, } from "next/font/google";
 import "./globals.css";
 import { Suspense } from "react";
-// import {headers} from "next/headers";
 
 import NavBar from "../components/NavBar";
 import Footer from "../components/Footer";
 import Particles from "../components/Particles";
 
 import PrivacyNotice from "../components/PrivacyNotice";
+import JsonLd from "../components/JsonLd";
+import { personSchema, websiteSchema } from "./lib/seo";
 
 
 
@@ -24,7 +25,9 @@ export const metadata = {
     default: "Patcharadol | Portfolio",
     template: "%s | Patcharadol Portfolio",
   },
-  description: "Patcharadol Portfolio Website for Graphic Designer, Motion Designer, 3D Modeler and Web Developer Freelance",
+  description: "Portfolio of Patcharadol Soimanee (พัชรดล สร้อยมะณี), a freelance graphic designer, motion designer, 3D modeler and web developer based in Bangkok, Thailand.",
+  applicationName: "Patcharadol Portfolio",
+  category: "portfolio",
   keywords: [
     "พัชรดล",
     "สร้อยมะณี",
@@ -46,7 +49,8 @@ export const metadata = {
     type: "website",
     title: "Patcharadol | Portfolio",
     description: "Patcharadol Portfolio Website for Graphic Designer, Motion Designer, 3D Modeler and Web Developer Freelance",
-    locale: "th_TH",
+    locale: "en_US",
+    alternateLocale: ["th_TH"],
     url: "https://www.patcharadol-portfolio.com",
     siteName: "Patcharadol Portfolio",
     images: [
@@ -75,7 +79,15 @@ export const metadata = {
       "max-snippet": -1,
       "max-video-preview": -1,
     },
-}
+  },
+
+  // ใส่โค้ดยืนยันจาก Google Search Console / Bing Webmaster Tools ใน .env
+  verification: {
+    google: process.env.GOOGLE_SITE_VERIFICATION,
+    other: process.env.BING_SITE_VERIFICATION
+      ? { "msvalidate.01": process.env.BING_SITE_VERIFICATION }
+      : undefined,
+  },
 
 };
 
@@ -95,20 +107,12 @@ export const dynamicParams = true; // this page does not support dynamic route s
 
 export default async function RootLayout({ children }) {
 
-  // const nonce = (await headers()).get("x-nonce");
   return (
     <html lang='en'>
       <body
         className={`${ibm.className} antialiased`}
       >
-        {/* <script
-          nonce={nonce}
-          dangerouslySetInnerHTML={{
-            __html: `
-              console.log("Hello");
-            `,
-          }}
-        /> */}
+        <JsonLd data={[personSchema, websiteSchema]} />
         <NavBar />
 
         <div style={{ width: '100%', height: '100%', position: 'fixed', zIndex: -1 }} >

@@ -73,12 +73,16 @@ const scrollToFirstCard = () => {
 
 
 
-export default function ProjectsClient() {
-  const [loading, setLoading] = useState(true)
-  const [projectDatas, setProjectDatas] = useState([]);
+// initialProjects มาจาก server (projects/page.jsx) ทำให้ HTML แรกมีรายการผลงานครบ
+export default function ProjectsClient({ initialProjects }) {
+  const hasInitialData = Array.isArray(initialProjects) && initialProjects.length > 0
+  const [loading, setLoading] = useState(!hasInitialData)
+  const [projectDatas, setProjectDatas] = useState(hasInitialData ? initialProjects : []);
 
 
   useEffect(() => {
+    if (hasInitialData) return
+
     async function getProjects() {
 
       try {
@@ -110,7 +114,7 @@ export default function ProjectsClient() {
     }
 
     getProjects();
-  }, []);
+  }, [hasInitialData]);
 
 
   const Datas = projectDatas; // นำเข้าข้อมูลจาก ProjectData

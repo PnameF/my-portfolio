@@ -1,5 +1,5 @@
 'use client'
-import { React, useState, useEffect } from 'react'
+import { useState, useEffect } from 'react'
 
 
 import HeroSection from "../components/Home/Herosection";
@@ -8,15 +8,22 @@ import Linejob from "../components/Linejob";
 import Skillsection from './../components/Home/Skillsection';
 import Projectsection from './../components/Home/Projectsection';
 import Contactsection from './../components/Home/Contactsection';
+import { HOME_PROJECT_IDS } from './lib/homeConfig';
 
 
 
 
-export default function HomeClient() {
-const [loading, setLoading] = useState(true)
-  const [Homedata, setHomedata] = useState(null);
-  const [projects, setProjects] = useState([]);
+
+// initialProjects / initialHomedata มาจาก server (home/page.jsx)
+// ทำให้ HTML แรกมีเนื้อหาครบ ถ้าไม่มีค่อย fetch ฝั่ง client
+export default function HomeClient({ initialProjects, initialHomedata }) {
+const hasInitialData = Boolean(initialHomedata)
+const [loading, setLoading] = useState(!hasInitialData)
+  const [Homedata, setHomedata] = useState(initialHomedata ?? null);
+  const [projects, setProjects] = useState(initialProjects ?? []);
 useEffect(() => {
+  if (hasInitialData) return
+
   async function fetchAllData() {
     try {
       setLoading(true)
@@ -28,7 +35,7 @@ useEffect(() => {
             "Content-Type": "application/json",
           },
           body: JSON.stringify({
-            ids: ["25", "14", "22", "13"],
+            ids: HOME_PROJECT_IDS,
           }),
         }),
 
@@ -66,7 +73,7 @@ useEffect(() => {
   }
 
   fetchAllData()
-}, [])
+}, [hasInitialData])
 
 if (loading) return <div className='h-dvh w-h-dvh'></div>
 

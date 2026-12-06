@@ -1,7 +1,9 @@
 import { notFound } from "next/navigation";
 import ProjectClient from "./ProjectClient";
 import {backendFetch} from '../../lib/backend';
-import { baseKeywords } from '../../lib/seo';
+import { baseKeywords, DEFAULT_OG_IMAGE, PERSON_ID, SITE_URL, WEBSITE_ID, breadcrumbSchema } from '../../lib/seo';
+import { cleanTitle, toIsoDate } from '../../lib/data';
+import JsonLd from '../../../components/JsonLd';
 
 function isValidProjectSlug(slug) {
   if (!slug) return false;
@@ -82,6 +84,44 @@ async function getAllTagNames() {
   }
 }
 
+function projectDescription(project) {
+  if (project.seoDescription) return project.seoDescription;
+
+  const text = String(project.description ?? "").replace(/\s+/g, " ").trim();
+  if (!text) return `${cleanTitle(project.title)} — a project by Patcharadol Soimanee.`;
+
+  return text.length > 160 ? `${text.slice(0, 157).trimEnd()}…` : text;
+}
+
+function projectSchema(project) {
+  const url = `${SITE_URL}/projects/${project.slug}`;
+  const name = cleanTitle(project.title);
+  const date = toIsoDate(project.date);
+
+  return [
+    {
+      "@type": "CreativeWork",
+      "@id": `${url}#work`,
+      url,
+      name,
+      headline: name,
+      description: String(project.description ?? "").trim() || undefined,
+      image: project.thumbnail || undefined,
+      ...(date && { dateCreated: date, datePublished: date }),
+      keywords: [...(project.tags ?? []), ...(project.skills ?? [])].join(", ") || undefined,
+      genre: project.tags?.length ? project.tags : undefined,
+      creator: { "@id": PERSON_ID },
+      author: { "@id": PERSON_ID },
+      isPartOf: { "@id": WEBSITE_ID },
+    },
+    breadcrumbSchema([
+      { name: "Home", path: "/home" },
+      { name: "Projects", path: "/projects" },
+      { name, path: `/projects/${project.slug}` },
+    ]),
+  ];
+}
+
 export async function generateMetadata({ params }) {
   const { slug } = await params;
 
@@ -99,10 +139,8 @@ export async function generateMetadata({ params }) {
     };
   }
 
-  const description =
-    project.seoDescription ||
-    project.description?.slice(0, 160) ||
-    `View ${project.title} project.`;
+  const title = project.seoTitle || cleanTitle(project.title);
+  const description = projectDescription(project);
 
   // Titles look like "Name | Category", so each part is a keyword too.
   const titleParts =
@@ -120,11 +158,11 @@ export async function generateMetadata({ params }) {
   ];
 
   const image =
-    project.img1 ||
-    "/og-image.jpg";
+    project.thumbnail ||
+    DEFAULT_OG_IMAGE;
 
   return {
-    title: project.seoTitle || project.title,
+    title,
 
     description,
 
@@ -136,7 +174,7 @@ export async function generateMetadata({ params }) {
 
     openGraph: {
       type: "article",
-      title: project.seoTitle || project.title,
+      title,
       description,
 
       url: `/projects/${project.slug}`,
@@ -151,7 +189,7 @@ export async function generateMetadata({ params }) {
 
     twitter: {
       card: "summary_large_image",
-      title: project.seoTitle || project.title,
+      title,
       description,
       images: [image],
     },
@@ -168,11 +206,18 @@ export default async function ProjectPages({ params }) {
     getAllTagNames(),
   ]);
 
+  if (!project) {
+    notFound();
+  }
+
   return (
+    <>
+    <JsonLd data={projectSchema(project)} />
     <ProjectClient
       product={project}
       allTags={allTags}
       allSkills={allSkills}
     />
+    </>
   );
 }

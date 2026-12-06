@@ -12,11 +12,14 @@ import CTAsection from "../../components/About/CTAsection";
 
 import "../../styles/about.css";
 
-export default function AboutClient() {
-  const [AboutData, setAbout] = useState(null);
-  const [loading, setLoading] = useState(true);
+// initialData มาจาก server (about/page.jsx) ทำให้ HTML แรกมีเนื้อหาครบ
+export default function AboutClient({ initialData }) {
+  const [AboutData, setAbout] = useState(initialData ?? null);
+  const [loading, setLoading] = useState(!initialData);
 
   useEffect(() => {
+    if (initialData) return;
+
     async function getAbouts() {
       try {
         const response = await fetch("/api/abouts");
@@ -36,7 +39,7 @@ export default function AboutClient() {
     }
 
     getAbouts();
-  }, []);
+  }, [initialData]);
 
   if (loading) {
     return <div className="h-dvh w-full" />;

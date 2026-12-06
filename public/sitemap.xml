@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.patcharadol-portfolio.com/home</loc>
     <changefreq>monthly</changefreq>
@@ -22,147 +22,287 @@
   </url>
   <url>
     <loc>https://www.patcharadol-portfolio.com/privacy-policy</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
   <url>
     <loc>https://www.patcharadol-portfolio.com/projects/all-in-design-website</loc>
+    <lastmod>2025-03-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/donnu2idb/image/upload/v1774360094/all1_di63zy.jpg</image:loc>
+      <image:title>All in Design Website | Front-end</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.patcharadol-portfolio.com/projects/cats-fusion-linesticker</loc>
+    <lastmod>2025-02-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/donnu2idb/image/upload/v1784650307/cat-fusion_fep9az.jpg</image:loc>
+      <image:title>Cats Fusion | Line Sticker Creator</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.patcharadol-portfolio.com/projects/apple-3d-model</loc>
+    <lastmod>2025-02-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/donnu2idb/image/upload/v1774359784/APP_qs6tzw.jpg</image:loc>
+      <image:title>Apple 3D model</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.patcharadol-portfolio.com/projects/white-bubble-branding</loc>
+    <lastmod>2025-01-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/donnu2idb/image/upload/v1784651811/WB-brand1_qglxgn.jpg</image:loc>
+      <image:title>White Bubble | Brand Design</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.patcharadol-portfolio.com/projects/introvert%26extrovert-thesis</loc>
+    <lastmod>2024-10-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/donnu2idb/image/upload/v1774359945/THESIS_g9cszl.png</image:loc>
+      <image:title>เรามารู้จัก Introvert &amp; Extrovert กันเถอะ | Thesis Project</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.patcharadol-portfolio.com/projects/PnameF-twitch-theme</loc>
+    <lastmod>2024-03-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/donnu2idb/image/upload/v1774360453/PF_puoogn.png</image:loc>
+      <image:title>PnameF Twitch Elements&amp;Scene Theme | Twitch</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.patcharadol-portfolio.com/projects/TheCS-short-teaser</loc>
+    <lastmod>2023-10-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/donnu2idb/image/upload/v1774360511/TheCSPoster_ftkvsk.jpg</image:loc>
+      <image:title>The CS | Short film Teaser</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.patcharadol-portfolio.com/projects/halloween-book</loc>
+    <lastmod>2023-08-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/donnu2idb/image/upload/v1784652166/Book01_avy4mb.png</image:loc>
+      <image:title>Halloween Coloring for kind book</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.patcharadol-portfolio.com/projects/PnameF-shirt</loc>
+    <lastmod>2023-05-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/donnu2idb/image/upload/v1784652197/PF-t01_kllowh.png</image:loc>
+      <image:title>PnameF Shirt Design | Twitch: P_name_F</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.patcharadol-portfolio.com/projects/LineGame-shortfilm</loc>
+    <lastmod>2023-03-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/donnu2idb/image/upload/v1786719522/LineGame_y6s44m.png</image:loc>
+      <image:title>LineGame | Shortfilm</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.patcharadol-portfolio.com/projects/kansudtaii-mv</loc>
+    <lastmod>2022-09-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/donnu2idb/image/upload/v1786723086/%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%A2_nq7dgi.png</image:loc>
+      <image:title>ครั้งสุดท้าย MV</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.patcharadol-portfolio.com/projects/Bluecat-LineTheme</loc>
+    <lastmod>2022-06-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/donnu2idb/image/upload/v1786726350/Cattheme_p6sc4x.png</image:loc>
+      <image:title>BlueCat | Line Theme</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.patcharadol-portfolio.com/projects/SummerIcecream-Banner</loc>
+    <lastmod>2025-04-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/donnu2idb/image/upload/v1786726720/A_Ibanner_fp1ncx.jpg</image:loc>
+      <image:title>Summer New Icecream Banner Design</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.patcharadol-portfolio.com/projects/Kumhug-LocalBrand</loc>
+    <lastmod>2024-02-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/donnu2idb/image/upload/v1786727225/kum01_f1fk6p.jpg</image:loc>
+      <image:title>การออกแบบพัฒนาผลิตภัณฑ์และบรรจุภัณฑ์ วิสาหกิจชุมชนผลิตภัณฑ์แปรรูปจากผ้า วัดศรีอุโมงค์คำ | Local Brand Design</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.patcharadol-portfolio.com/projects/DesignMediaPhoto</loc>
+    <lastmod>2024-06-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/donnu2idb/image/upload/v1774360105/DMUP_tlxlqh.png</image:loc>
+      <image:title>ภาพถ่ายงานโปรโมทชมรม Design Media</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.patcharadol-portfolio.com/projects/All-in-Design-Photos</loc>
+    <lastmod>2024-08-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/donnu2idb/image/upload/v1786728209/banner-allin_cvcre3.png</image:loc>
+      <image:title>งานถ่ายภาพสำหรับงานนิทรรศการ All in Design</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.patcharadol-portfolio.com/projects/Yodchoco-Brand</loc>
+    <lastmod>2024-02-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/donnu2idb/image/upload/v1786728592/YD_01_sjv00p.jpg</image:loc>
+      <image:title>การออกแบบพัฒนาอัตลักษณ์แบรนด์วิสาหกิจชุมชนโกโก้ อีซังวาฮัง | Brand Design</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.patcharadol-portfolio.com/projects/KVMotion-DMHT-Party-Intern</loc>
+    <lastmod>2025-01-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/donnu2idb/image/upload/v1786729458/KVDM_dmm910.jpg</image:loc>
+      <image:title>KV Motion DMHT Party DIAGEO</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.patcharadol-portfolio.com/projects/KVMotion-CREW-AS-ONE-Party-Intern</loc>
+    <lastmod>2025-01-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/donnu2idb/image/upload/v1774358280/KVLQ_hoaxcl.jpg</image:loc>
+      <image:title>KV Motion CREW AS ONE Party LinQtec</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.patcharadol-portfolio.com/projects/LogoMotion-ThePixelOne-Intern</loc>
+    <lastmod>2025-02-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/donnu2idb/image/upload/v1784652297/PX_jkjpv8.png</image:loc>
+      <image:title>Logo Motion THE PIXEL ONE PRODUCTION CO.,LTD</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.patcharadol-portfolio.com/projects/LogoMotion-BoostUp-Intern</loc>
+    <lastmod>2025-02-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/donnu2idb/image/upload/v1774359808/MotionBU_sisjia.gif</image:loc>
+      <image:title>Logo Motion BoostUp</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.patcharadol-portfolio.com/projects/KVMotion-Honda-Night2025-Intern</loc>
+    <lastmod>2025-01-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/donnu2idb/image/upload/v1774358275/Honda_pnmixr.jpg</image:loc>
+      <image:title>Honda TheGolden Night 2025</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.patcharadol-portfolio.com/projects/KVMotion-BDMS-Party-Intern</loc>
+    <lastmod>2025-01-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/donnu2idb/image/upload/v1784652556/KVBDMS_jdkakp.png</image:loc>
+      <image:title>KV Motion THE INFLUENCER TUEK TUK Party BDMS</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.patcharadol-portfolio.com/projects/Motion-Maider</loc>
+    <lastmod>2025-08-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/donnu2idb/image/upload/v1774359185/maider-cover_fjsaxk.png</image:loc>
+      <image:title>Motion Graphic work at Maider co.,ltd</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.patcharadol-portfolio.com/projects/Rose-3DAnimationshort</loc>
+    <lastmod>2023-10-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/donnu2idb/image/upload/v1784652733/Rose_AV_o6gagb.png</image:loc>
+      <image:title>Rose Advernture | 3D Animation sort film</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.patcharadol-portfolio.com/projects/OrangeProduct-BannerDesign</loc>
+    <lastmod>2025-08-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/donnu2idb/image/upload/v1775486264/Poster_FB_mockup_02_wwtdhu.jpg</image:loc>
+      <image:title>Stand-up Pouch dried orange Product Banner Design</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.patcharadol-portfolio.com/projects/Dancing-with-Ghosts</loc>
+    <lastmod>2025-10-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/donnu2idb/image/upload/v1774358918/Dancing_with_Ghosts_xczsix.jpg</image:loc>
+      <image:title>Dancing with Ghosts [DEMO] | YouTube Thumbnail</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.patcharadol-portfolio.com/projects/Donate-web</loc>
+    <lastmod>2026-08-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/donnu2idb/image/upload/v1790539471/donateweb_jpz3eq.png</image:loc>
+      <image:title>Donate web | Website</image:title>
+    </image:image>
   </url>
 </urlset>

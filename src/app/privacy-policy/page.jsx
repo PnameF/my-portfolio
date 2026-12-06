@@ -5,6 +5,9 @@ export const metadata = {
   title: "Privacy Policy",
   description: "Privacy Policy and information about how this website handles user data.",
   keywords: [...baseKeywords, "Privacy Policy", "นโยบายความเป็นส่วนตัว", "Cookie Policy"],
+  alternates: {
+    canonical: "/privacy-policy",
+  },
 };
 
 export default function PrivacyPolicyPage() {

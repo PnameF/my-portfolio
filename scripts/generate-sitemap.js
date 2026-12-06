@@ -7,6 +7,27 @@ loadEnvConfig(process.cwd());
 
 const BASE_URL = "https://www.patcharadol-portfolio.com";
 
+function escapeXml(value) {
+  return String(value)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&apos;");
+}
+
+// dd/mm/yyyy -> yyyy-mm-dd
+function toIsoDate(date) {
+  const match = /^(\d{1,2})\/(\d{1,2})\/(\d{4})$/.exec(String(date ?? "").trim());
+  if (!match) return undefined;
+  const [, d, m, y] = match;
+  return `${y}-${m.padStart(2, "0")}-${d.padStart(2, "0")}`;
+}
+
+function cleanTitle(title) {
+  return String(title).split("|").map((p) => p.trim()).filter(Boolean).join(" | ");
+}
+
 async function generateSitemap() {
   try {
     console.log("Generating sitemap...");
@@ -37,7 +58,8 @@ async function generateSitemap() {
     // Static pages
     const urls = [
       {
-        loc: BASE_URL,
+        // / ถูก redirect ไป /home จึงใส่ /home (หน้าที่ canonical ชี้ไป)
+        loc: `${BASE_URL}/home`,
         priority: "1.0",
         changefreq: "monthly",
       },
@@ -58,8 +80,8 @@ async function generateSitemap() {
       },
       {
         loc: `${BASE_URL}/privacy-policy`,
-        priority: "0.8",
-        changefreq: "monthly",
+        priority: "0.3",
+        changefreq: "yearly",
       },
 
       // Dynamic project pages
@@ -67,19 +89,27 @@ async function generateSitemap() {
         .filter((project) => project?.slug)
         .map((project) => ({
           loc: `${BASE_URL}/projects/${encodeURIComponent(project.slug)}`,
+          lastmod: toIsoDate(project.date),
+          image: project.thumbnail,
+          title: project.title,
           priority: "0.8",
           changefreq: "monthly",
         })),
     ];
 
     const xml = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${urls
   .map(
-    ({ loc, priority, changefreq }) => `  <url>
-    <loc>${loc}</loc>
+    ({ loc, lastmod, image, title, priority, changefreq }) => `  <url>
+    <loc>${escapeXml(loc)}</loc>${lastmod ? `
+    <lastmod>${lastmod}</lastmod>` : ""}
     <changefreq>${changefreq}</changefreq>
-    <priority>${priority}</priority>
+    <priority>${priority}</priority>${image ? `
+    <image:image>
+      <image:loc>${escapeXml(image)}</image:loc>${title ? `
+      <image:title>${escapeXml(cleanTitle(title))}</image:title>` : ""}
+    </image:image>` : ""}
   </url>`
   )
   .join("\n")}

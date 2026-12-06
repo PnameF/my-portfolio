@@ -1,6 +1,7 @@
 import AboutClient from "./AboutClient";
 import JsonLd from "../../components/JsonLd";
 import { getAbout } from "../lib/data";
+import { withAboutImageSizes } from "../lib/imageSize";
 import {
   SEO,
   PERSON_ID,
@@ -12,7 +13,8 @@ import {
 export const metadata = SEO.about;
 
 export default async function AboutPage() {
-  const about = await getAbout();
+  // ใส่ขนาดจริงของรูป ให้ skeleton จองพื้นที่ตาม aspect-ratio รูปจริง
+  const about = await withAboutImageSizes(await getAbout());
 
   const certificates = Array.isArray(about?.certificates)
     ? about.certificates

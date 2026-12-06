@@ -9,6 +9,7 @@ import ExpTimeline from "../../components/About/ExpTimeline";
 import SkillsAbout from "../../components/About/SkillsAbout";
 import Certificatescontent from "../../components/About/Certificatescontent";
 import CTAsection from "../../components/About/CTAsection";
+import { AboutSkeleton } from "../../components/Skeletons/PageSkeletons";
 
 import "../../styles/about.css";
 
@@ -42,7 +43,7 @@ export default function AboutClient({ initialData }) {
   }, [initialData]);
 
   if (loading) {
-    return <div className="h-dvh w-full" />;
+    return <AboutSkeleton />;
   }
 
   if (!AboutData) {

@@ -90,3 +90,55 @@ body {
 }
 
 
+
+/* Skeleton loading (ใช้กับ components/Skeleton.jsx)
+   อยู่ใน @layer components เพื่อให้ utility ของ Tailwind (เช่น absolute) override ได้ */
+@layer components {
+  .skeleton {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .skeleton-dark {
+    background-color: rgb(255 255 255 / 0.14);
+  }
+
+  .skeleton-light {
+    background-color: #e3e2e4;
+  }
+
+  .skeleton::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    transform: translateX(-100%);
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      rgb(255 255 255 / 0.16) 50%,
+      transparent 100%
+    );
+    animation: skeleton-shimmer 1.6s ease-in-out infinite;
+  }
+
+  .skeleton-light::after {
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      rgb(255 255 255 / 0.6) 50%,
+      transparent 100%
+    );
+  }
+}
+
+@keyframes skeleton-shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton::after {
+    animation: none;
+  }
+}

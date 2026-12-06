@@ -4,6 +4,7 @@ import {backendFetch} from '../../lib/backend';
 import { baseKeywords, DEFAULT_OG_IMAGE, PERSON_ID, SITE_URL, WEBSITE_ID, breadcrumbSchema } from '../../lib/seo';
 import { cleanTitle, toIsoDate } from '../../lib/data';
 import JsonLd from '../../../components/JsonLd';
+import { withProjectImageSizes } from '../../lib/imageSize';
 
 function isValidProjectSlug(slug) {
   if (!slug) return false;
@@ -201,14 +202,17 @@ export default async function ProjectPages({ params }) {
    if (!isValidProjectSlug(slug)) {
     notFound();}
 
-  const [project, { allTags, allSkills }] = await Promise.all([
+  const [rawProject, { allTags, allSkills }] = await Promise.all([
     getProject(slug),
     getAllTagNames(),
   ]);
 
-  if (!project) {
+  if (!rawProject) {
     notFound();
   }
+
+  // ใส่ขนาดจริงของรูป ให้ skeleton จองพื้นที่ตาม aspect-ratio รูปจริง
+  const project = await withProjectImageSizes(rawProject);
 
   return (
     <>

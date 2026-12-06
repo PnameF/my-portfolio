@@ -127,7 +127,7 @@ export default async function RootLayout({ children }) {
             disableRotation={false}
           />
         </div>
-        <Suspense fallback={<div>Loading...</div>}>
+        <Suspense fallback={<div className="min-h-dvh bg-primary" />}>
         {/* <PageLoading className="absolute bg-primary -z-500"></PageLoading> */}
           {children}
         </Suspense>

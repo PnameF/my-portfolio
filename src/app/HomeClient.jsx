@@ -9,6 +9,7 @@ import Skillsection from './../components/Home/Skillsection';
 import Projectsection from './../components/Home/Projectsection';
 import Contactsection from './../components/Home/Contactsection';
 import { HOME_PROJECT_IDS } from './lib/homeConfig';
+import { HomeSkeleton } from '../components/Skeletons/PageSkeletons';
 
 
 
@@ -75,7 +76,7 @@ useEffect(() => {
   fetchAllData()
 }, [hasInitialData])
 
-if (loading) return <div className='h-dvh w-h-dvh'></div>
+if (loading) return <HomeSkeleton />
 
 
   return (

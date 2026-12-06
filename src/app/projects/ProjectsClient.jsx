@@ -13,6 +13,7 @@ import { useSearchParams, useRouter } from 'next/navigation';
 import { IoSearch } from "react-icons/io5";
 import Link from 'next/link';
 import AnimatedContent from '../../components/AnimatedContent';
+import { ProjectsSkeleton } from '../../components/Skeletons/PageSkeletons';
 
 
 // 👇 helper ฟังก์ชันเรียงลำดับ
@@ -201,7 +202,7 @@ export default function ProjectsClient({ initialProjects }) {
 
 
 
-  if (loading) return <div className='h-dvh w-h-dvh'></div>
+  if (loading) return <ProjectsSkeleton />
 
   return (
 

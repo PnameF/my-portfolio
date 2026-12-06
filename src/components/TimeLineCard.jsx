@@ -1,4 +1,4 @@
-import Image from "next/image";
+import SkeletonImage from "./SkeletonImage";
 import { useRef, useEffect } from "react";
 import {
     motion,
@@ -73,12 +73,14 @@ export default function TimeLineCard({ data, reverse, active, setActiveId, }) {
                         <span
                             className="md:hidden font-label-caps text-label-capstext-electric-blue mb-2 block">{data.years}</span>
                         <div className="flex flex-row gap-x-2">
-                            {data?.img?.map((img) => (
+                            {data?.img?.map((img, i) => (
                                 <div key={img}
                                     className="relative w-full h-auto mb-4 bg-white rounded-lg p-2 shadow-sm border border-outline-variant/30 md:ml-auto">
-                                    <Image alt={`${data.title} Projects`} width={800} height={600}
-                                        sizes="(max-width: 768px) 100vw, 50vw" className="w-full h-auto object-contain"
-                                        src={img} unoptimized={img?.endsWith(".gif")} />
+                                    <SkeletonImage tone="light" alt={`${data.title} Projects`}
+                                        width={data.imgSizes?.[i]?.width} height={data.imgSizes?.[i]?.height}
+                                        fallbackRatio="4 / 3"
+                                        sizes="(max-width: 768px) 100vw, 50vw" className="object-contain"
+                                        src={img} />
                                 </div>))}
                         </div>
 

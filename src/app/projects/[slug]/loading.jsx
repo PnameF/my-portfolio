@@ -1,7 +1,5 @@
-import {React} from "react"
+import { ProjectDetailSkeleton } from "../../../components/Skeletons/PageSkeletons";
 
 export default function Loading() {
-  return (
-    <div className='h-dvh w-h-dvh'></div>
-  );
+  return <ProjectDetailSkeleton />;
 }

@@ -1,4 +1,4 @@
-import Image from "next/image";
+import SkeletonImage from "./SkeletonImage";
 import React from 'react'
 import { MdOutlineDateRange } from "react-icons/md";
 
@@ -120,14 +120,14 @@ export default function Card({
                 className="flex flex-col outline-0 outline-blue-400 mt-10 mb-2 mx-auto h-fit md:min-h-100  max-w-75 2xl:max-w-330
                  rounded-xl overflow-hidden hover:shadow-2xl transition duration-500 ease-in-out transform hover:-translate-y-1 hover:scale-105 hover:outline-2 hover:outline-blue-400 hover:outline-offset-4 group"
             >
-                <Image
-                    width={300}
-                    height={240}
-                    className="rounded-lg object-cover h-50 md:h-44 lg:h-60 w-full max-h-50 shadow-[0_0_24px_rgba(34,42,53,0.06),0_1px_1px_rgba(0,0,0,0.05),0_0_0_1px_rgba(34,42,53,0.04),0_0_4px_rgba(34,42,53,0.08),0_16px_68px_rgba(47,48,55,0.05),0_1px_0_rgba(255,255,255,0.1)_inset]"
-                    src={data.thumbnail}
-                    unoptimized={data.thumbnail?.endsWith(".gif")}
-                    alt={data.title}
-                />
+                <div className="relative rounded-lg overflow-hidden h-50 md:h-44 lg:h-60 w-full max-h-50 shadow-[0_0_24px_rgba(34,42,53,0.06),0_1px_1px_rgba(0,0,0,0.05),0_0_0_1px_rgba(34,42,53,0.04),0_0_4px_rgba(34,42,53,0.08),0_16px_68px_rgba(47,48,55,0.05),0_1px_0_rgba(255,255,255,0.1)_inset]">
+                    <SkeletonImage
+                        fill
+                        sizes="(max-width: 768px) 100vw, 300px"
+                        src={data.thumbnail}
+                        alt={data.title}
+                    />
+                </div>
                 <div className='flex flex-row items-center gap-1 py-3 px-2 text-white'>
                         <MdOutlineDateRange className=' size-4' />
                         <h6 className='text-[10px] '>{data.date}</h6>
